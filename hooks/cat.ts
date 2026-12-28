@@ -77,7 +77,7 @@ export const faceFor = (look: Look, tick: number): string => {
   }
 }
 
-// The theme colour a remark is drawn in, by the look Mango shows. Theme keys follow the
+// The theme color a remark is drawn in, by the look Mango shows. Theme keys follow the
 // person's theme, so these stay readable in light and dark.
 export const toneFor = (look: Look): string => {
   switch (look) {

@@ -26,7 +26,7 @@ const NOSE = '#0a0708'
 const CLOSED = '#8a6f60'
 const HEART = '#e5484d'
 
-// Accent marks share the README mood card colours.
+// Accent marks share the README mood card colors.
 const SLEEP_MARK = '#b9a6ff'
 const PROUD_MARK = '#ffc24d'
 const RUFFLED_MARK = '#ff8a80'
@@ -40,7 +40,7 @@ type Point = [number, number]
 const r1 = (n: number): number => Math.round(n * 10) / 10
 const P = (x: number, y: number): string => `${r1(x)} ${r1(y)}`
 
-// Mirrors every point in a path around her centre line at x 52.
+// Mirrors every point in a path around her center line at x 52.
 const flipPath = (d: string): string => d.replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (_, x: string, y: string) => `${r1(104 - Number(x))} ${y}`)
 
 // A fur outline around an ellipse: tufts with pointed tips. depth(a) is the tuft length

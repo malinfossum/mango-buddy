@@ -99,7 +99,7 @@ test('the still picture has no motion and hides the hover heart', () => {
   }
 })
 
-test('each mood has a theme colour for its remarks', () => {
+test('each mood has a theme color for its remarks', () => {
   expect(toneFor('proud')).toBe('success')
   expect(toneFor('ruffled')).toBe('error')
   expect(toneFor('worried')).toBe('warning')
@@ -123,7 +123,7 @@ test('each activity has its own rows, and the busy ones alternate', () => {
   }
 })
 
-test('activity lines speak in the claude colour, a pounce or chase in success', () => {
+test('activity lines speak in the claude color, a pounce or chase in success', () => {
   for (const look of ['sniffing', 'watching', 'peering', 'waiting'] as const) expect(toneFor(look)).toBe('claude')
   expect(toneFor('pouncing')).toBe('success')
   expect(toneFor('chasing')).toBe('success')

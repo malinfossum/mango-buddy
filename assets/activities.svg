@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 458" width="1200" height="458" role="img" aria-labelledby="title desc">
   <title id="title">What Mango does while Claude works</title>
-  <desc id="desc">Six colour cards, one per activity, each with Mango's terminal face and her desktop drawing. Sniffing: at files Claude reads. Watching: as Claude edits a file. Peering: out at the web. Waiting: while a command runs. Pouncing: on a fresh commit. Chasing: a push out the door.</desc>
+  <desc id="desc">Six color cards, one per activity, each with Mango's terminal face and her desktop drawing. Sniffing: at files Claude reads. Watching: as Claude edits a file. Peering: out at the web. Waiting: while a command runs. Pouncing: on a fresh commit. Chasing: a push out the door.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2b1c40"/>

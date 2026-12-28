@@ -131,7 +131,7 @@ test('a short desktop band draws the picture at half size', async ($, on) => {
   expect(cat?.props.height).toBe(24)
 })
 
-test('a remark takes the mood colour and the context figure stays dim', async ($, on) => {
+test('a remark takes the mood color and the context figure stays dim', async ($, on) => {
   mock.clock(on)
   mock.store(on)
   answerStart(on)
@@ -1053,7 +1053,7 @@ test('a Bash run of more than forty ticks that succeeds says she kept watch; for
   expect(await lineOf(ui)).toMatch(/^Mango .*\b31 s\.$/)
 })
 
-test('a successful commit or push speaks in the success colour', async ($, on) => {
+test('a successful commit or push speaks in the success color', async ($, on) => {
   const clock = mock.clock(on)
   memoryStore(on)
   answerStart(on)

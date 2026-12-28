@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 458" width="1200" height="458" role="img" aria-labelledby="title desc">
   <title id="title">Mango's moods</title>
-  <desc id="desc">Six colour cards, one per mood, each with Mango's terminal face and her desktop drawing. Awake: just being here. Working: kneads while Claude works. Proud: purrs at green test runs. Sleeping: naps when you go quiet. Ruffled: after a failed command. Worried: when context passes 20 percent.</desc>
+  <desc id="desc">Six color cards, one per mood, each with Mango's terminal face and her desktop drawing. Awake: just being here. Working: kneads while Claude works. Proud: purrs at green test runs. Sleeping: naps when you go quiet. Ruffled: after a failed command. Worried: when context passes 20 percent.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2b1c40"/>

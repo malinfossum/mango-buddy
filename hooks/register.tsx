@@ -450,7 +450,7 @@ export const register: Register = on => {
     // the art draws the art with an empty line, never a negative slice.
     const room = Math.max(0, e.props.bodyColumns - (isShort ? FACE_WIDTH : ART_WIDTH) - GAP)
     const text = (said ?? `context ${await read($, contextPercent)} %`).slice(0, room)
-    // A remark takes the look's theme colour; the context figure stays dim.
+    // A remark takes the look's theme color; the context figure stays dim.
     const tone = said === null ? {} : { color: toneFor(look) }
     const speech = muted ? null : (
       <>
