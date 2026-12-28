@@ -77,7 +77,7 @@ Say `y` to add the marketplace, then pick **user** scope so she follows you into
 - **She only glances at names.** She may say the name of a file Claude reads or edits, or the site it visits, and nothing more: never a folder, a search, a command or its output. `/mango mute` keeps her quiet.
 - **She dresses for the room.** In the terminal she is plain ASCII, so she fits any terminal. In the desktop Code tab she is a little drawing of the real Mango.
 - **She is alive on desktop.** She breathes, blinks, twitches an ear and swishes her tail, and each mood moves in its own way. She holds still when your system asks for reduced motion, unless you tell her `/mango move`.
-- **She speaks in your colours.** Her remarks use your theme's colours, so they stay readable in light and dark.
+- **She speaks in your colors.** Her remarks use your theme's colors, so they stay readable in light and dark.
 - **She makes room.** On a narrow or short band she curls up into a single line.
 - **She works everywhere.** The terminal and the desktop Code tab alike.
 
@@ -94,7 +94,7 @@ claude plugin test .
 
 The `.claude-plugin/types/` folder that `tsconfig.json` extends is laid by the engine after the first `claude plugin validate .` or load, so run that before `tsc`.
 
-Contributions are welcome and come in under this repo's MIT licence.
+Contributions are welcome and come in under this repo's MIT license.
 
 <br>
 
